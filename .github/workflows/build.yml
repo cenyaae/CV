@@ -19,12 +19,12 @@ jobs:
       - name: cv
         uses: dante-ev/latex-action@latest
         with:
-          root_file: ${{ env.FILE }}
+          root_file: ${{ env.FILE }}.tex
           working_directory: ${{ env.DIR }}
       - name: cv-no
         uses: dante-ev/latex-action@latest
         with:
-          root_file: ${{ env.FILE-NOR }}
+          root_file: ${{ env.FILE-NOR }}.tex
           working_directory: ${{ env.DIR }}
       - name: move en cv
         run: mkdir -p github_artifacts && mv ${{ env.DIR }}/${{ env.FILE }}.pdf ./github_artifacts/
